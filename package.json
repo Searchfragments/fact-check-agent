@@ -1,0 +1,12 @@
+{
+  "name": "fact-check-agent",
+  "version": "0.1.0",
+  "description": "Check any document, AI answer or claim against every AI and source with Search Fragments. Free, no API key.",
+  "type": "module",
+  "bin": { "fact-check": "check.mjs" },
+  "scripts": { "check": "node check.mjs", "sample": "node check.mjs examples/sample.md", "agent": "node agent.mjs" },
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "repository": "github:Searchfragments/fact-check-agent",
+  "homepage": "https://searchfragments.com"
+}
