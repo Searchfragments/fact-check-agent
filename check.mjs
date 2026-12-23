@@ -16,9 +16,9 @@ const PAGE = 25 // scan_document checks at most 25 points per call
 // Every verdict maps to one of four plain labels.
 const LABEL = {
   supported: 'Found', ORIGIN_OF_TRUTH: 'Found', REGISTRY_RECORD: 'Found',
-  partially_supported: 'Leads', PARTIAL_ORIGIN: 'Leads',
+  partially_supported: 'Leads', PARTIAL_ORIGIN: 'Leads', // insufficient_evidence: not enough to settle it, so leads
   unsupported: 'Contradicted',
-  insufficient_evidence: 'Not reachable', NOT_REACHABLE: 'Not reachable',
+  insufficient_evidence: 'Leads', NOT_REACHABLE: 'Not reachable',
 }
 const COLOR = { Found: 32, Leads: 33, Contradicted: 31, 'Not reachable': 90 }
 const tty = process.stdout.isTTY

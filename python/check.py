@@ -15,7 +15,7 @@ LABEL = {
     "supported": "Found", "ORIGIN_OF_TRUTH": "Found", "REGISTRY_RECORD": "Found",
     "partially_supported": "Leads", "PARTIAL_ORIGIN": "Leads",
     "unsupported": "Contradicted",
-    "insufficient_evidence": "Not reachable", "NOT_REACHABLE": "Not reachable",
+    "insufficient_evidence": "Leads", "NOT_REACHABLE": "Not reachable",
 }
 PAGE = 25  # scan_document checks at most 25 points per call
 
